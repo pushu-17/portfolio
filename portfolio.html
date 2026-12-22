@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            color: #222;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #60a5fa;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        section {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .home {
+            background: #dbeafe;
+            padding: 100px 10%;
+        }
+
+        .home h1 {
+            font-size: 40px;
+            color: #172554;
+            margin-bottom: 15px;
+        }
+
+        .home p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        h2 {
+            color: #172554;
+            margin-bottom: 25px;
+        }
+
+        .skills, .projects {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            width: 220px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #0002;
+        }
+
+        .card h3 {
+            color: #2563eb;
+            margin-bottom: 10px;
+        }
+
+        #contact p {
+            margin: 12px;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>My Portfolio</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <h1>Hello, I'm Pushpa</h1>
+        <p>Computer Science Engineering Student</p>
+        <p>Welcome to my personal portfolio website!</p>
+        <a href="#about" class="btn">Explore More</a>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a Computer Science student interested in
+            programming, web development and technology.
+            I enjoy learning new skills and creating projects.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills">
+            <div class="card">
+                <h3>HTML</h3>
+                <p>Web Page Structure</p>
+            </div>
+
+            <div class="card">
+                <h3>CSS</h3>
+                <p>Web Page Designing</p>
+            </div>
+
+            <div class="card">
+                <h3>Python</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="card">
+                <h3>Java</h3>
+                <p>Object Oriented Programming</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="projects">
+            <div class="card">
+                <h3>Portfolio Website</h3>
+                <p>Personal website using HTML and CSS.</p>
+            </div>
+
+            <div class="card">
+                <h3>Student Management</h3>
+                <p>A simple student record management project.</p>
+            </div>
+
+            <div class="card">
+                <h3>AI Project</h3>
+                <p>Basic artificial intelligence project.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: nandhinipuspa@gmail.com</p>
+        <p>Phone: +91 XXXXXXXXXX</p>
+        <p>LinkedIn: Your LinkedIn Profile</p>
+        <a href="mailto:yourmail@gmail.com" class="btn">
+            Send Email
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 My Portfolio | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
